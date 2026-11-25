@@ -9,8 +9,8 @@ def L(l,place,label=None,cls="xl"):
 for _l in T:
     T[_l]["arts"]=[dict(a,done=T[_l]["done"],rel=T[_l]["rel"],fine=T[_l]["fine"]) for a in T[_l]["arts"]]
 
-AK=["morgen"]
-ALT={"de":{"pano":"Ein heller, frischer Morgen","morgen":"Morgenlicht am Fenster"},"fr":{"pano":"Un matin clair et frais","morgen":"Lumière du matin à la fenêtre"},"it":{"pano":"Un mattino chiaro e fresco","morgen":"Luce del mattino alla finestra"}}
+AK=["morgen","wasser","bewegung","mittag"]
+ALT={"de":{"pano":"Ein heller, frischer Morgen","morgen":"Morgenlicht am Fenster","wasser":"Wasser und frisches Obst auf dem Tisch","bewegung":"Ein Weg im Freien in warmem Licht","mittag":"Ein ruhiger Moment am Nachmittag"},"fr":{"pano":"Un matin clair et frais","morgen":"Lumière du matin à la fenêtre","wasser":"De l'eau et des fruits frais sur la table","bewegung":"Un chemin en plein air dans une lumière chaude","mittag":"Un moment calme de l'après-midi"},"it":{"pano":"Un mattino chiaro e fresco","morgen":"Luce del mattino alla finestra","wasser":"Acqua e frutta fresca sul tavolo","bewegung":"Un sentiero all'aperto nella luce calda","mittag":"Un momento tranquillo del pomeriggio"}}
 
 # ---------- generated placeholder artwork (soft skin-tone blobs) ----------
 def art(seed,w=1600,h=900,n=16):
